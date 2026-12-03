@@ -632,6 +632,11 @@ criteria = "safe-to-deploy"
 version = "1.1.13"
 criteria = "safe-to-deploy"
 
+[[exemptions.pin-project-lite]]
+version = "0.2.19"
+criteria = "safe-to-deploy"
+notes = "Yanked-crate fix 2026-12-03: 0.2.14-0.2.18 yanked upstream; 0.2.19 tightens pin_project! parsing (drop-guarantee soundness). Changelog read; exempted, not line-audited."
+
 [[exemptions.piper]]
 version = "0.2.5"
 criteria = "safe-to-deploy"
